@@ -1,6 +1,6 @@
 # Requires colorama; install with: pip install colorama
 import colorama
-colorama.init(autoreset=True)
+colorama.init(autoreset=True)#resets color back to default after each print statement
 
 print(colorama.Fore.GREEN + "Adding Color to Your Python Output")
 print(colorama.Fore.RED + "This second text is a different color.")
